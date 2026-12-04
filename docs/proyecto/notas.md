@@ -29,6 +29,9 @@ nota 1, salvo justificación avisada antes del plazo. Los sprints se pueden **co
 final**: la nota del sprint no cambia, pero la entrega final evalúa la versión corregida. Si crees que tu
 nota no refleja tu entrega, escribe a **sebastian.azocarm@usm.cl** o plantéalo en la tutoría del jueves.
 
+!!! question "¿Te falta algo?"
+    Si te falta una nota, una entrega registrada o un integrante en tu grupo, o crees que hay un error, avísanos en el **[formulario “¿Te falta algo?”](https://script.google.com/macros/s/AKfycby3AdVFXsXJICNyJQotjrw8HXkDZ0YUYaY3GnEVEJyBOXpTJ3wBlaH56JVeW3hJa1_I/exec){ target="_blank" }** antes del **jueves 10 de diciembre, 23:59**. Pide nombre del grupo, tu nombre, curso y sede (Casa Central o Vitacura).
+
 ## Alvami
 
 <div class="nt-team">
