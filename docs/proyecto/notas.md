@@ -32,6 +32,15 @@ nota no refleja tu entrega, escribe a **sebastian.azocarm@usm.cl** o plantéalo 
 !!! question "¿Te falta algo?"
     Si te falta una nota, una entrega registrada o un integrante en tu grupo, o crees que hay un error, avísanos en el **[formulario “¿Te falta algo?”](https://script.google.com/macros/s/AKfycby3AdVFXsXJICNyJQotjrw8HXkDZ0YUYaY3GnEVEJyBOXpTJ3wBlaH56JVeW3hJa1_I/exec){ target="_blank" }** antes del **jueves 10 de diciembre, 23:59**. Pide nombre del grupo, tu nombre, curso y sede (Casa Central o Vitacura).
 
+## Equipos
+
+Cada equipo y sus integrantes. Si tu nombre no aparece o está en el equipo equivocado, avísanos en el formulario de arriba.
+
+| Equipo | Caso | Integrantes |
+|---|---|---|
+| Alvami | A · FinTrust | Michael Muñoz · Alejandra Gallardo · Valentina Wallis Godoy |
+| Emanix | B · MercaSur | Emilio Venegas · Alexandra Vásquez · Nicolás Nahum |
+
 ## Alvami
 
 <div class="nt-team">
